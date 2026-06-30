@@ -24,6 +24,8 @@ Si eres un estudiante graduad@ interesad@ en trabajar conmigo, se puede comunica
 
 ## Estudiantes subgraduados
 
+Si eres un estudiante subgraduad@ interesad@ en trabajar conmigo, se puede comunicar a [tatiana.castro1@upr.edu](mailto:tatiana.castro1@upr.edu).
+
 ### Presentes
 
 ### Pasados

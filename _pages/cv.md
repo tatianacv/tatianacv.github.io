@@ -77,7 +77,8 @@ Service and leadership
 * September 2025-Present: ICPC UPR-RP Chapter Trainer
 * October 2025-Present: Mentor to UPR-RP Student Organization Include Girls
 * April 2022: 2022 CRA-WP Grad Cohort for Women Workshop, New Orleans, LA, US
-* Reviews: 
+* Reviews:
+  * 2026: Reviewer for EMSE 26
   * 2024: Reviewer for ISSTA 24 AE
   * 2024: Reviewer for Programming Artifacts, Vol 8
   * 2023: Reviewer for ISSTA AE
