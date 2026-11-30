@@ -4,6 +4,10 @@ permalink: /labesfuerzo/
 author_profile: true
 ---
 
+# ¿En qué se trabaja en este laboratorio?
+
+En el Laboratorio Esfuerzo investigamos cómo construir software más seguro, más fácil de mantener y más eficiente. Nos enfocamos en la ingeniería de software, los lenguajes de programación y el desarrollo de software seguro, en particular para sistemas de aprendizaje profundo (deep learning), cuyo código depende de grandes cantidades de datos y a menudo se desarrolla con poca atención a su calidad. Analizamos ese código para detectar problemas de diseño, vulnerabilidades y prácticas que desperdician recursos. Luego desarrollamos herramientas que recomiendan y automatizan mejoras, buscando un balance entre la mantenibilidad y la sostenibilidad.
+
 # ¿Por qué el nombre de Laboratorio Esfuerzo?
 
 El nombre de este laboratorio honra la memoria del investigador, profesor y puertorriqueño Francis N. Castro Montalvo, quien fue estudiante y docente de la Universidad de Puerto Rico, Recinto de Río Piedras. Francis tenía tres grandes amores en su vida: su familia, las matemáticas y la Universidad de Puerto Rico. Fue un ser humano responsable, trabajador, curioso y creativo, que transmitía a quienes lo rodeaban la importancia de la perseverancia mediante su famoso mantra: “Esfuerzo, esfuerzo”.

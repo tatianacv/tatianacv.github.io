@@ -78,6 +78,7 @@ Service and leadership
 * October 2025-Present: Mentor to UPR-RP Student Organization Include Girls
 * April 2022: 2022 CRA-WP Grad Cohort for Women Workshop, New Orleans, LA, US
 * Reviews:
+  * 2026: Program Committe for AIPerf 2027 (ICSE 2027)
   * 2026: Reviewer for EMSE 26
   * 2024: Reviewer for ISSTA 24 AE
   * 2024: Reviewer for Programming Artifacts, Vol 8
