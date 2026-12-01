@@ -6,7 +6,7 @@ author_profile: true
 
 # ¿En qué se trabaja en este laboratorio?
 
-En el Laboratorio Esfuerzo investigamos cómo construir software más seguro, más fácil de mantener y más eficiente. Nos enfocamos en la ingeniería de software, los lenguajes de programación y el desarrollo de software seguro, en particular para sistemas de aprendizaje profundo (deep learning), cuyo código depende de grandes cantidades de datos y a menudo se desarrolla con poca atención a su calidad. Analizamos ese código para detectar problemas de diseño, vulnerabilidades y prácticas que desperdician recursos. Luego desarrollamos herramientas que recomiendan y automatizan mejoras, buscando un balance entre la mantenibilidad y la sostenibilidad.
+En el Laboratorio Esfuerzo investigamos cómo construir software más seguro, más fácil de mantener y más eficiente. Nos enfocamos en la ingeniería de software, los lenguajes de programación y el desarrollo de software seguro, en particular para sistemas de aprendizaje profundo (deep learning), cuyo código depende de grandes cantidades de datos y en muchos casos se desarrolla con poca atención a su calidad. Analizamos ese código para detectar problemas de diseño, vulnerabilidades y prácticas que desperdician recursos. Luego desarrollamos herramientas que recomiendan y automatizan mejoras, buscando un balance entre la mantenibilidad y la sostenibilidad.
 
 # ¿Por qué el nombre de Laboratorio Esfuerzo?
 
